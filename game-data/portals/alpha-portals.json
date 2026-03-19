@@ -1,0 +1,13 @@
+[
+  {
+    "id": "rift-001",
+    "name": "Genesis Gate",
+    "location": {
+      "lat": 37.8199,
+      "lng": -122.4783
+    },
+    "status": "neutral",
+    "energy": 100,
+    "owner": null
+  }
+]
